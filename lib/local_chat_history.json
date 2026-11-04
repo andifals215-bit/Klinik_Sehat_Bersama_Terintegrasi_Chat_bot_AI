@@ -1,0 +1,116 @@
+{
+  "2c8cf96b-c67a-4cd8-aac5-9194cc6d5482": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-11-03T14:34:34.492Z"
+    }
+  ],
+  "ba9bdbaf-f1b0-43e9-bbbb-9689d48f7bc0": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-11-03T14:35:32.712Z"
+    },
+    {
+      "id": "e4cda954-2b14-4896-aeff-6b4023187ae7",
+      "sender": "user",
+      "sender_name": "Budi Santoso",
+      "text": "halo",
+      "time": "21.35",
+      "isDanger": false,
+      "created_at": "2026-11-03T14:35:42.416Z"
+    },
+    {
+      "id": "8b6cd1a5-7351-4c3c-9adf-16551ad1b408",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo Bapak/Ibu Budi Santoso. Berdasarkan resep aktif Anda di Klinik Kosasih:\n\nTidak ada resep obat aktif saat ini.\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?",
+      "time": "21.35",
+      "isDanger": false,
+      "created_at": "2026-11-03T14:35:43.080Z"
+    },
+    {
+      "id": "5eb553b9-65d7-47ca-b2e9-331f0faed30e",
+      "sender": "user",
+      "sender_name": "Budi Santoso",
+      "text": "kenapa obatnya tidak ketelen ya",
+      "time": "23.09",
+      "isDanger": false,
+      "created_at": "2026-11-04T16:09:06.914Z"
+    },
+    {
+      "id": "63fb0be3-eea4-4872-878b-e6a0a550f156",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo Bapak/Ibu Budi Santoso. Berdasarkan resep aktif Anda di Klinik Kosasih:\n\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n2. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?",
+      "time": "23.09",
+      "isDanger": false,
+      "created_at": "2026-11-04T16:09:09.066Z"
+    },
+    {
+      "id": "1ca8a325-8a9a-464f-9652-94dcf6815402",
+      "sender": "user",
+      "sender_name": "Budi Santoso",
+      "text": "kenapa kaki saya sakit setelah meminum obat ini",
+      "time": "23.09",
+      "isDanger": false,
+      "created_at": "2026-11-04T16:09:24.326Z"
+    },
+    {
+      "id": "a87f7c49-f917-41d1-a412-50881655bb93",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo Bapak/Ibu Budi Santoso, terima kasih telah menyampaikan keluhan Anda.\n\nBerdasarkan resep aktif Anda:\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n2. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n\nKami memahami kekhawatiran Anda mengenai: \"*kenapa kaki saya sakit setelah meminum obat ini*\"\n\nPastikan Anda tetap mengonsumsi obat sesuai aturan yang sudah diberikan, minum air putih yang cukup, dan istirahat yang teratur.\n\n📋 **Keluhan Anda telah kami teruskan ke Apoteker Klinik Kosasih** agar dapat ditinjau dan ditangani lebih lanjut. Apoteker kami akan segera merespons dan memberikan panduan yang lebih spesifik untuk kondisi Anda. Mohon menunggu balasan dari tim kami.",
+      "time": "23.09",
+      "isDanger": true,
+      "created_at": "2026-11-04T16:09:27.273Z"
+    }
+  ],
+  "d030f89f-6652-44df-a547-5aa9329b3a7d": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-11-03T14:36:35.743Z"
+    }
+  ],
+  "bf7a7e39-1906-45aa-9fdd-476299c278bf": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-11-03T14:36:56.741Z"
+    }
+  ],
+  "d58adc31-2f57-4f6e-aeb6-8f013ba5e56b": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-11-03T14:40:38.741Z"
+    }
+  ],
+  "1bdbdcb5-6c71-4a36-a46f-cb3776d13744": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-11-04T16:11:40.279Z"
+    }
+  ]
+}

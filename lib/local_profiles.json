@@ -1,0 +1,49 @@
+[
+  {
+    "id": "d030f89f-6652-44df-a547-5aa9329b3a7d",
+    "username": "admin",
+    "password_hash": "$2a$10$7Z2vA8X4c5R0QY1M7rQjO.B6zM8l8rM0a3e8h3o3p3q3r3s3t3u3v",
+    "role": "admin",
+    "full_name": "Siti Aminah, A.Md.RMIK",
+    "phone": "081298765432",
+    "nik": "3273012345670001"
+  },
+  {
+    "id": "bf7a7e39-1906-45aa-9fdd-476299c278bf",
+    "username": "dokter",
+    "password_hash": "$2a$10$7Z2vA8X4c5R0QY1M7rQjO.B6zM8l8rM0a3e8h3o3p3q3r3s3t3u3v",
+    "role": "dokter",
+    "full_name": "dr. Hendra Pratama, Sp.PD",
+    "phone": "081312345678",
+    "nik": "3273012345670002"
+  },
+  {
+    "id": "d58adc31-2f57-4f6e-aeb6-8f013ba5e56b",
+    "username": "apoteker",
+    "password_hash": "$2a$10$7Z2vA8X4c5R0QY1M7rQjO.B6zM8l8rM0a3e8h3o3p3q3r3s3t3u3v",
+    "role": "apoteker",
+    "full_name": "apt. Rina Marina, S.Farm",
+    "phone": "081398761234",
+    "nik": "3273012345670003"
+  },
+  {
+    "id": "ba9bdbaf-f1b0-43e9-bbbb-9689d48f7bc0",
+    "username": "pasien",
+    "password_hash": "$2a$10$7Z2vA8X4c5R0QY1M7rQjO.B6zM8l8rM0a3e8h3o3p3q3r3s3t3u3v",
+    "role": "pasien",
+    "full_name": "Budi Santoso",
+    "phone": "085712349999",
+    "nik": "3273012345670004",
+    "allergies": "Alergi Penisilin (Gatal & Ruam Kulit)"
+  },
+  {
+    "id": "1bdbdcb5-6c71-4a36-a46f-cb3776d13744",
+    "username": "deni",
+    "password_hash": "$2a$10$7Wgz4WRlS.duU0QcWk2.H.z1T30q0yzwnsQE23p3rZxify1cTXWg6",
+    "role": "pasien",
+    "full_name": "DENI",
+    "phone": "08637353736",
+    "nik": "8373637383938",
+    "allergies": "tidak ada"
+  }
+]

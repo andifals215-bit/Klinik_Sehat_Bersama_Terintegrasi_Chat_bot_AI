@@ -1,0 +1,16 @@
+[
+  {
+    "sender_id": "ba9bdbaf-f1b0-43e9-bbbb-9689d48f7bc0",
+    "sender_name": "Budi Santoso",
+    "patient_id": "ba9bdbaf-f1b0-43e9-bbbb-9689d48f7bc0",
+    "patient_name": "Budi Santoso",
+    "message": "[ESKALASI AI - KELUHAN PASIEN]: kenapa kaki saya sakit setelah meminum obat ini",
+    "category": "MEDIS",
+    "priority": "NORMAL",
+    "target_role": "apoteker",
+    "is_resolved": false,
+    "id": "3f600044-c9c6-4e05-9dcf-7bcb43d00235",
+    "replies": [],
+    "created_at": "2026-11-04T16:09:24.509Z"
+  }
+]

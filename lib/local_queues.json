@@ -1,0 +1,30 @@
+[
+  {
+    "ticket_number": "A-002",
+    "barcode_token": "KK-A-002-78430",
+    "patient_id": "1bdbdcb5-6c71-4a36-a46f-cb3776d13744",
+    "patient_name": "DENI",
+    "doctor_id": "b0000000-0000-0000-0000-000000000002",
+    "doctor_name": "dr. Hendra Pratama, Sp.PD",
+    "poli": "Poli Penyakit Dalam",
+    "status": "HADIR",
+    "complaint": "sakit ati\n",
+    "check_in_time": "2026-11-04T16:12:50.152Z",
+    "id": "6455e617-d834-4392-8b5e-a79d04ce8a79",
+    "created_at": "2026-11-04T16:11:50.837Z"
+  },
+  {
+    "ticket_number": "A-001",
+    "barcode_token": "KK-A-001-67436",
+    "patient_id": "ba9bdbaf-f1b0-43e9-bbbb-9689d48f7bc0",
+    "patient_name": "Budi Santoso",
+    "doctor_id": "b0000000-0000-0000-0000-000000000002",
+    "doctor_name": "dr. Hendra Pratama, Sp.PD",
+    "poli": "Poli Penyakit Dalam",
+    "status": "SELESAI",
+    "complaint": "sakit kepala\n",
+    "check_in_time": "2026-11-03T14:36:45.257Z",
+    "id": "98b08775-aec0-419f-8fd2-d6ac3b106dce",
+    "created_at": "2026-11-03T14:36:18.243Z"
+  }
+]
