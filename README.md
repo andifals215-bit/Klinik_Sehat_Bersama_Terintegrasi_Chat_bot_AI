@@ -1,4 +1,4 @@
-# PANDUAN PENGGUNAAN & ARSITEKTUR SISTEM "KLINIK KOSASIH"
+# PANDUAN PENGGUNAAN & ARSITEKTUR SISTEM "KLINIK SEHAT BERSAMA"
 Sistem Pelayanan Digital Terintegrasi Berbasis Next.js, Supabase, Gemini AI, & NVIDIA Speech-to-Text.
 
 ---
@@ -61,7 +61,7 @@ GEMINI_API_KEY=AIzaSy...
 NVIDIA_STT_API_KEY=nvapi-...
 
 # JWT Secret untuk Autentikasi Session Cookie
-JWT_SECRET=klinik_kosasih_secure_jwt_secret_key_2026_super_safe
+JWT_SECRET=klinik_sehat_bersama_secure_jwt_secret_key_2026_super_safe
 ```
 
 ---

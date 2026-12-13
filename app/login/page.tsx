@@ -69,9 +69,9 @@ export default function LoginPage() {
         {/* Clinic Identity Branding */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-24 h-24 rounded-full overflow-hidden shadow-2xl bg-white p-1 mb-4 border-4 border-yellow-400">
-            <img src="/logo.png" alt="Logo Klinik Kosasih" className="w-full h-full object-contain" />
+            <img src="/logo.png" alt="Logo Klinik Sehat Bersama" className="w-full h-full object-contain" />
           </div>
-          <h1 className="text-3xl font-extrabold text-white tracking-tight drop-shadow-md">KLINIK KOSASIH</h1>
+          <h1 className="text-3xl font-extrabold text-white tracking-tight drop-shadow-md">KLINIK SEHAT BERSAMA</h1>
           <p className="text-xs font-bold tracking-wider text-yellow-300 uppercase mt-1">UNTUK HIDUP SEHAT • LAMPUNG</p>
           <p className="text-xs text-green-100/80 mt-0.5">Sistem Pelayanan Klinik Digital Terintegrasi</p>
         </div>
@@ -177,7 +177,7 @@ export default function LoginPage() {
 
         {/* Footer Note */}
         <p className="text-center text-xs text-slate-400 mt-6">
-          © 2026 Klinik Kosasih. Hak Cipta Dilindungi Undang-Undang.
+          © 2026 Klinik Sehat Bersama. Hak Cipta Dilindungi Undang-Undang.
         </p>
       </div>
 

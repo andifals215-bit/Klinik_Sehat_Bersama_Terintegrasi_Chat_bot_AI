@@ -887,7 +887,7 @@ export default function AdminDashboard() {
               </div>
               <h3 className="font-bold text-slate-900 text-sm">Master Daftar Obat</h3>
               <p className="text-xs text-slate-500">
-                Terhubung dengan katalog obat farmasi Klinik Kosasih (Paracetamol, Amoxicillin, Cetirizine, Vitamin C, Amlodipine).
+                Terhubung dengan katalog obat farmasi Klinik Sehat Bersama (Paracetamol, Amoxicillin, Cetirizine, Vitamin C, Amlodipine).
               </p>
             </div>
 

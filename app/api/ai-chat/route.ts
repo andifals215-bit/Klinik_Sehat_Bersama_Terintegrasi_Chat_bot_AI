@@ -128,7 +128,7 @@ export async function POST(request: Request) {
       : 'Tidak ada resep obat aktif saat ini.';
 
     const systemPrompt = `
-Anda adalah "AI Clinical Assistant Klinik Kosasih", asisten farmasi dan kesehatan ramah untuk pasien.
+Anda adalah "AI Clinical Assistant Klinik Sehat Bersama", asisten farmasi dan kesehatan ramah untuk pasien.
 Tugas Anda HANYA memberikan penjelasan mengenai aturan pakai, waktu konsumsi, dan petunjuk umum obat yang ADA pada daftar resep aktif pasien di bawah ini:
 
 === DATA RESEP AKTIF PASIEN (STRICT ISOLATED SANDBOX) ===
@@ -143,7 +143,7 @@ ATURAN WAJIB SISTEM:
 2. JANGAN mendiagnosis penyakit baru secara definitif.
 3. Gunakan bahasa Indonesia yang sopan, empatik, jelas, dan menenangkan.
 4. Jawab pertanyaan seputar jam minum, sesudah/sebelum makan, dan tips umum (misal perbanyak air putih).
-5. ${isDangerTriggered ? 'PERHATIAN DARURAT: Pesan pasien mengandung keluhan efek samping BERAT. Sampaikan pesan kewaspadaan pertolongan pertama standar, minta pasien menghentikan sementara obat yang dicurigai jika timbul reaksi alergi berat, dan tegaskan bahwa tim Apoteker Klinik Kosasih telah menerima notifikasi darurat ini dan akan segera merespons langsung.' : isEscalationTriggered ? 'PERHATIAN: Pasien menyampaikan keluhan intens atau pertanyaan yang memerlukan perhatian lebih. Berikan jawaban yang empatik dan informatif berdasarkan resep aktif, lalu SAMPAIKAN bahwa keluhan mereka telah diteruskan ke Apoteker Klinik Kosasih agar mendapat penanganan lebih lanjut. Minta pasien tetap tenang dan menunggu respons dari apoteker.' : ''}
+5. ${isDangerTriggered ? 'PERHATIAN DARURAT: Pesan pasien mengandung keluhan efek samping BERAT. Sampaikan pesan kewaspadaan pertolongan pertama standar, minta pasien menghentikan sementara obat yang dicurigai jika timbul reaksi alergi berat, dan tegaskan bahwa tim Apoteker Klinik Sehat Bersama telah menerima notifikasi darurat ini dan akan segera merespons langsung.' : isEscalationTriggered ? 'PERHATIAN: Pasien menyampaikan keluhan intens atau pertanyaan yang memerlukan perhatian lebih. Berikan jawaban yang empatik dan informatif berdasarkan resep aktif, lalu SAMPAIKAN bahwa keluhan mereka telah diteruskan ke Apoteker Klinik Sehat Bersama agar mendapat penanganan lebih lanjut. Minta pasien tetap tenang dan menunggu respons dari apoteker.' : ''}
 `;
 
     const geminiKey = process.env.GEMINI_API_KEY;
@@ -167,11 +167,11 @@ ATURAN WAJIB SISTEM:
     // Fallback cerdas jika Gemini API Key belum dimasukkan
     if (!aiReply) {
       if (isDangerTriggered) {
-        aiReply = `⚠️ **Pemberitahuan Kewaspadaan Medis:**\n\nKeluhan yang Anda sampaikan (*${message}*) berpotensi merupakan reaksi sensitivitas atau efek samping obat.\n\n**Langkah Pertolongan Pertama:**\n1. Hentikan sementara konsumsi obat yang dicurigai.\n2. Tetap tenang dan jangan mengonsumsi obat lain tanpa anjuran.\n3. Jangan khawatir, pesan Anda telah **secara otomatis dieskalasi ke Apoteker & Tim Medis Klinik Kosasih dengan status HIGH PRIORITY (Medical Flag)**. Apoteker kami akan segera menghubungi atau menjawab keluhan Anda secara langsung. Segera menuju IGD terdekat jika terjadi sesak napas berat.`;
+        aiReply = `⚠️ **Pemberitahuan Kewaspadaan Medis:**\n\nKeluhan yang Anda sampaikan (*${message}*) berpotensi merupakan reaksi sensitivitas atau efek samping obat.\n\n**Langkah Pertolongan Pertama:**\n1. Hentikan sementara konsumsi obat yang dicurigai.\n2. Tetap tenang dan jangan mengonsumsi obat lain tanpa anjuran.\n3. Jangan khawatir, pesan Anda telah **secara otomatis dieskalasi ke Apoteker & Tim Medis Klinik Sehat Bersama dengan status HIGH PRIORITY (Medical Flag)**. Apoteker kami akan segera menghubungi atau menjawab keluhan Anda secara langsung. Segera menuju IGD terdekat jika terjadi sesak napas berat.`;
       } else if (isEscalationTriggered) {
-        aiReply = `Halo Bapak/Ibu ${user.fullName}, terima kasih telah menyampaikan keluhan Anda.\n\nBerdasarkan resep aktif Anda:\n${medicineContext}\n\nKami memahami kekhawatiran Anda mengenai: "*${message}*"\n\nPastikan Anda tetap mengonsumsi obat sesuai aturan yang sudah diberikan, minum air putih yang cukup, dan istirahat yang teratur.\n\n📋 **Keluhan Anda telah kami teruskan ke Apoteker Klinik Kosasih** agar dapat ditinjau dan ditangani lebih lanjut. Apoteker kami akan segera merespons dan memberikan panduan yang lebih spesifik untuk kondisi Anda. Mohon menunggu balasan dari tim kami.`;
+        aiReply = `Halo Bapak/Ibu ${user.fullName}, terima kasih telah menyampaikan keluhan Anda.\n\nBerdasarkan resep aktif Anda:\n${medicineContext}\n\nKami memahami kekhawatiran Anda mengenai: "*${message}*"\n\nPastikan Anda tetap mengonsumsi obat sesuai aturan yang sudah diberikan, minum air putih yang cukup, dan istirahat yang teratur.\n\n📋 **Keluhan Anda telah kami teruskan ke Apoteker Klinik Sehat Bersama** agar dapat ditinjau dan ditangani lebih lanjut. Apoteker kami akan segera merespons dan memberikan panduan yang lebih spesifik untuk kondisi Anda. Mohon menunggu balasan dari tim kami.`;
       } else {
-        aiReply = `Halo Bapak/Ibu ${user.fullName}. Berdasarkan resep aktif Anda di Klinik Kosasih:\n\n${medicineContext}\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?`;
+        aiReply = `Halo Bapak/Ibu ${user.fullName}. Berdasarkan resep aktif Anda di Klinik Sehat Bersama:\n\n${medicineContext}\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?`;
       }
     }
 

@@ -1,5 +1,5 @@
 -- ==============================================================================
--- KLINIK KOSASIH - SUPABASE PRODUCTION DATABASE SCHEMA & INITIAL SEED
+-- KLINIK SEHAT BERSAMA - SUPABASE PRODUCTION DATABASE SCHEMA & INITIAL SEED
 -- ==============================================================================
 
 -- Enable UUID extension
@@ -182,6 +182,6 @@ ON CONFLICT DO NOTHING;
 -- Seed Shared Inbox contoh eskalasi
 INSERT INTO public.shared_inbox (id, sender_id, sender_name, patient_id, patient_name, message, category, priority, target_role, is_resolved)
 VALUES
-    ('70000000-0000-0000-0000-000000000001', 'd0000000-0000-0000-0000-000000000004', 'Budi Santoso', 'd0000000-0000-0000-0000-000000000004', 'Apakah Klinik Kosasih buka layanan poli gigi pada hari Minggu?', 'NON_MEDIS', 'NORMAL', 'admin', false)
+    ('70000000-0000-0000-0000-000000000001', 'd0000000-0000-0000-0000-000000000004', 'Budi Santoso', 'd0000000-0000-0000-0000-000000000004', 'Apakah Klinik Sehat Bersama buka layanan poli gigi pada hari Minggu?', 'NON_MEDIS', 'NORMAL', 'admin', false)
 ON CONFLICT DO NOTHING;
 

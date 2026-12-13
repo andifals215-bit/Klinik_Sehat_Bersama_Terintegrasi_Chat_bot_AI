@@ -40,7 +40,7 @@ export default function PasienDashboard() {
       id: 'init-msg',
       sender: 'ai',
       sender_name: 'AI Clinical Assistant',
-      text: 'Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab aturan minum obat aktif di Sandbox resep Anda.',
+      text: 'Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab aturan minum obat aktif di Sandbox resep Anda.',
       time: 'Baru saja',
     },
   ]);
@@ -562,7 +562,7 @@ export default function PasienDashboard() {
           <div className="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-lg">Barcode Kedatangan Pasien</h3>
             <p className="text-xs text-slate-500 mt-1">
-              Tunjukkan barcode ini kepada petugas loket Admin saat tiba di Klinik Kosasih.
+              Tunjukkan barcode ini kepada petugas loket Admin saat tiba di Klinik Sehat Bersama.
             </p>
 
             <div className="my-6 p-4 bg-white border-2 border-dashed border-purple-200 rounded-2xl flex flex-col items-center justify-center shadow-inner">

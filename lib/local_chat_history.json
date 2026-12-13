@@ -4,7 +4,7 @@
       "id": "welcome-msg",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
       "time": "Baru saja",
       "created_at": "2026-11-03T14:34:34.492Z"
     }
@@ -14,7 +14,7 @@
       "id": "welcome-msg",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
       "time": "Baru saja",
       "created_at": "2026-11-03T14:35:32.712Z"
     },
@@ -31,7 +31,7 @@
       "id": "8b6cd1a5-7351-4c3c-9adf-16551ad1b408",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo Bapak/Ibu Budi Santoso. Berdasarkan resep aktif Anda di Klinik Kosasih:\n\nTidak ada resep obat aktif saat ini.\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?",
+      "text": "Halo Bapak/Ibu Budi Santoso. Berdasarkan resep aktif Anda di Klinik Sehat Bersama:\n\nTidak ada resep obat aktif saat ini.\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?",
       "time": "21.35",
       "isDanger": false,
       "created_at": "2026-11-03T14:35:43.080Z"
@@ -49,7 +49,7 @@
       "id": "63fb0be3-eea4-4872-878b-e6a0a550f156",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo Bapak/Ibu Budi Santoso. Berdasarkan resep aktif Anda di Klinik Kosasih:\n\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n2. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?",
+      "text": "Halo Bapak/Ibu Budi Santoso. Berdasarkan resep aktif Anda di Klinik Sehat Bersama:\n\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n2. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n\nPastikan untuk mengonsumsi obat sesuai petunjuk di atas, minum air putih yang cukup, dan istirahat teratur. Ada hal lain seputar aturan minum obat Anda yang ingin ditanyakan?",
       "time": "23.09",
       "isDanger": false,
       "created_at": "2026-11-04T16:09:09.066Z"
@@ -67,7 +67,7 @@
       "id": "a87f7c49-f917-41d1-a412-50881655bb93",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo Bapak/Ibu Budi Santoso, terima kasih telah menyampaikan keluhan Anda.\n\nBerdasarkan resep aktif Anda:\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n2. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n\nKami memahami kekhawatiran Anda mengenai: \"*kenapa kaki saya sakit setelah meminum obat ini*\"\n\nPastikan Anda tetap mengonsumsi obat sesuai aturan yang sudah diberikan, minum air putih yang cukup, dan istirahat yang teratur.\n\n📋 **Keluhan Anda telah kami teruskan ke Apoteker Klinik Kosasih** agar dapat ditinjau dan ditangani lebih lanjut. Apoteker kami akan segera merespons dan memberikan panduan yang lebih spesifik untuk kondisi Anda. Mohon menunggu balasan dari tim kami.",
+      "text": "Halo Bapak/Ibu Budi Santoso, terima kasih telah menyampaikan keluhan Anda.\n\nBerdasarkan resep aktif Anda:\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n2. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam. Catatan Apoteker: Telah diverifikasi dan siap diserahkan.\n\nKami memahami kekhawatiran Anda mengenai: \"*kenapa kaki saya sakit setelah meminum obat ini*\"\n\nPastikan Anda tetap mengonsumsi obat sesuai aturan yang sudah diberikan, minum air putih yang cukup, dan istirahat yang teratur.\n\n📋 **Keluhan Anda telah kami teruskan ke Apoteker Klinik Sehat Bersama** agar dapat ditinjau dan ditangani lebih lanjut. Apoteker kami akan segera merespons dan memberikan panduan yang lebih spesifik untuk kondisi Anda. Mohon menunggu balasan dari tim kami.",
       "time": "23.09",
       "isDanger": true,
       "created_at": "2026-11-04T16:09:27.273Z"
@@ -78,7 +78,7 @@
       "id": "welcome-msg",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
       "time": "Baru saja",
       "created_at": "2026-11-03T14:36:35.743Z"
     }
@@ -88,7 +88,7 @@
       "id": "welcome-msg",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
       "time": "Baru saja",
       "created_at": "2026-11-03T14:36:56.741Z"
     }
@@ -98,7 +98,7 @@
       "id": "welcome-msg",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
       "time": "Baru saja",
       "created_at": "2026-11-03T14:40:38.741Z"
     }
@@ -108,9 +108,37 @@
       "id": "welcome-msg",
       "sender": "ai",
       "sender_name": "AI Clinical Assistant",
-      "text": "Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
       "time": "Baru saja",
       "created_at": "2026-11-04T16:11:40.279Z"
+    }
+  ],
+  "56963ee7-3ace-46ca-af65-f986e9942dbc": [
+    {
+      "id": "welcome-msg",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.",
+      "time": "Baru saja",
+      "created_at": "2026-12-13T13:59:00.935Z"
+    },
+    {
+      "id": "b6bb628a-fddf-49b1-a12d-8e51edb28774",
+      "sender": "user",
+      "sender_name": "abdul",
+      "text": "kenapa setelah meminum obat kepala saya sakit",
+      "time": "21.03",
+      "isDanger": false,
+      "created_at": "2026-12-13T14:03:02.672Z"
+    },
+    {
+      "id": "8c5f92dd-d683-4071-b878-1cf5c6aa5fc4",
+      "sender": "ai",
+      "sender_name": "AI Clinical Assistant",
+      "text": "Halo Bapak/Ibu abdul, terima kasih telah menyampaikan keluhan Anda.\n\nBerdasarkan resep aktif Anda:\n1. Paracetamol 500mg (500mg) - Aturan: 3x1, Sesudah Makan. Aturan Khusus: Bila demam, Kocok dahulu. Catatan Apoteker: makan sesudah makan\n\nKami memahami kekhawatiran Anda mengenai: \"*kenapa setelah meminum obat kepala saya sakit*\"\n\nPastikan Anda tetap mengonsumsi obat sesuai aturan yang sudah diberikan, minum air putih yang cukup, dan istirahat yang teratur.\n\n📋 **Keluhan Anda telah kami teruskan ke Apoteker Klinik Sehat Bersama** agar dapat ditinjau dan ditangani lebih lanjut. Apoteker kami akan segera merespons dan memberikan panduan yang lebih spesifik untuk kondisi Anda. Mohon menunggu balasan dari tim kami.",
+      "time": "21.03",
+      "isDanger": true,
+      "created_at": "2026-12-13T14:03:03.652Z"
     }
   ]
 }

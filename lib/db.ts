@@ -1282,7 +1282,7 @@ export async function resolveSharedInboxMessage(
     savePatientChatMessage(resolvedItem.patient_id, {
       id: randomUUID(),
       sender: 'system',
-      sender_name: 'Sistem Informasi Klinik Kosasih',
+      sender_name: 'Sistem Informasi Klinik Sehat Bersama',
       text: `Sesi konsultasi telah diselesaikan oleh ${resolvedBy}.${notes ? ` Instruksi akhir: "${notes}"` : ''}`,
       time: new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }),
       created_at: new Date().toISOString(),
@@ -1326,7 +1326,7 @@ export function getPatientChatHistory(patientId: string): ChatMessage[] {
       id: 'welcome-msg',
       sender: 'ai',
       sender_name: 'AI Clinical Assistant',
-      text: 'Halo! Saya AI Clinical Assistant Klinik Kosasih. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.',
+      text: 'Halo! Saya AI Clinical Assistant Klinik Sehat Bersama. Saya siap menjawab pertanyaan seputar aturan minum obat aktif di Sandbox Anda, atau meneruskan pesan ke Tenaga Medis jika ada efek samping.',
       time: 'Baru saja',
       created_at: new Date().toISOString(),
     };

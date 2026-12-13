@@ -2,7 +2,7 @@ import { SignJWT, jwtVerify } from 'jose';
 import bcrypt from 'bcryptjs';
 
 const JWT_SECRET = new TextEncoder().encode(
-  process.env.JWT_SECRET || 'klinik_kosasih_secure_jwt_secret_key_2026_super_safe'
+  process.env.JWT_SECRET || 'klinik_sehat_bersama_secure_jwt_secret_key_2026_super_safe'
 );
 
 export interface TokenPayload {

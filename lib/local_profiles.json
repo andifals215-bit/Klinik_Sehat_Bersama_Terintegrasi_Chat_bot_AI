@@ -45,5 +45,15 @@
     "phone": "08637353736",
     "nik": "8373637383938",
     "allergies": "tidak ada"
+  },
+  {
+    "id": "56963ee7-3ace-46ca-af65-f986e9942dbc",
+    "username": "abdul",
+    "password_hash": "$2a$10$.LM9qYb3ORCP82owbjsYruuu0PiH2eTvLLMcty96LDwOjClaevVmy",
+    "role": "pasien",
+    "full_name": "abdul",
+    "phone": "0848484827283",
+    "nik": "038487387383",
+    "allergies": "tidak ada"
   }
 ]

@@ -45,11 +45,11 @@ export default function Navbar({ user }: NavbarProps) {
           {/* Logo & Brand */}
           <div className="flex items-center space-x-3">
             <div className="w-10 h-10 rounded-full overflow-hidden shadow-md border-2 border-emerald-500 bg-white flex items-center justify-center shrink-0">
-              <img src="/logo.png" alt="Logo Klinik Kosasih" className="w-full h-full object-contain" />
+              <img src="/logo.png" alt="Logo Klinik Sehat Bersama" className="w-full h-full object-contain" />
             </div>
             <div>
               <div className="flex items-center space-x-2">
-                <span className="font-extrabold text-lg text-emerald-950 tracking-tight">KLINIK KOSASIH</span>
+                <span className="font-extrabold text-lg text-emerald-950 tracking-tight">KLINIK SEHAT BERSAMA</span>
                 <span className="hidden sm:inline-block px-2.5 py-0.5 text-[10px] uppercase font-black tracking-wider rounded-full bg-emerald-600 text-white shadow-sm">
                   Digital Care
                 </span>
@@ -102,7 +102,7 @@ export default function Navbar({ user }: NavbarProps) {
       </header>
 
       {/* Guidebook Modal */}
-      <GuidebookModal isOpen={isGuideOpen} onClose={() => setIsGuideOpen(false)} />
+      <GuidebookModal isOpen={isGuideOpen} onClose={() => setIsGuideOpen(false)} role={user?.role} />
     </>
   );
 }

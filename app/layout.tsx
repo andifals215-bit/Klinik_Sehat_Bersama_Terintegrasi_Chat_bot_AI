@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Klinik Kosasih - Sistem Pelayanan Digital Terintegrasi',
+  title: 'Klinik Sehat Bersama - Sistem Pelayanan Digital Terintegrasi',
   description: 'Aplikasi klinik terintegrasi berbasis alur digital: Pasien, Admin Loket, Dokter, dan Farmasi/Apoteker.',
 };
 
